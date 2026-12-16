@@ -2,7 +2,9 @@
 
 **Software Developer · Java · Gen AI**
 
-I build web applications for individual clients and teach Java as a freelance trainer. I’m looking for an entry-level Java or full-stack role, and I’m exploring how to integrate generative AI into web applications.
+I’m a 2025 Electronics and Communication Engineering graduate and a freelance Java trainer. I’ve built **four web applications for clients** using React, Node.js, Express and MongoDB. My projects help people book phone repairs, manage customer and learning records, organise business outreach and learn languages.
+
+I’m looking for an **entry-level Java or full-stack developer role** where I can build web applications and explore practical uses of generative AI.
 
 [Explore my portfolio](https://sreeharinath0303.github.io/) · [Browse my repositories](https://github.com/Sreeharinath0303?tab=repositories)
 
