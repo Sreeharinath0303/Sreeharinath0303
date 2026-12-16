@@ -19,6 +19,7 @@ Customers book a repair and track its progress. Service staff manage appointment
 | Project | What I built |
 | --- | --- |
 | CRM & LMS Suite | One application for customer records, user accounts and learning activities |
+| [Business Development Portal](https://github.com/Sreeharinath0303/Business-Development-Showcase) | A MERN application for submitting leads, reviewing decisions and tracking outcomes |
 | [LinguaCircle](https://github.com/Sreeharinath0303/LinguaCircle-Showcase) | A responsive language-learning site with navigation designed for small screens |
 | Raspberry Pi Braille Keyboard | A tactile keyboard that maps key combinations to Braille characters |
 | Smart Bike Parking | An Arduino Uno system that uses sensors to show available parking spaces in a mobile app |
